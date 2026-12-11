@@ -1,0 +1,476 @@
+{
+  "gateway/bridge": {
+    "info": {
+      "go_module": "github.com/kuetix/std-gateway",
+      "namespace": "gateway",
+      "class": "bridge",
+      "label": "Bridge Module",
+      "description": "Handles bridge operations for gateway service"
+    },
+    "methods": [
+      {
+        "value": "List",
+        "label": "List() (out0 domain.FlowStepResult)",
+        "names": "List() out0",
+        "types": "List() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/bridge.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "bridge",
+          "name": "List",
+          "receiver_type": "*bridgeTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Start",
+        "label": "Start(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Start(config) out0",
+        "types": "Start(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/bridge.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "bridge",
+          "name": "Start",
+          "receiver_type": "*bridgeTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List() (out0 domain.FlowStepResult)",
+        "names": "List() out0",
+        "types": "List() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/bridge.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "bridge",
+          "name": "List",
+          "receiver_type": "*bridgeTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Stop",
+        "label": "Stop() (out0 domain.FlowStepResult)",
+        "names": "Stop() out0",
+        "types": "Stop() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/bridge.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "bridge",
+          "name": "Stop",
+          "receiver_type": "*bridgeTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Start",
+        "label": "Start(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Start(config) out0",
+        "types": "Start(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/bridge.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "bridge",
+          "name": "Start",
+          "receiver_type": "*bridgeTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Stop",
+        "label": "Stop() (out0 domain.FlowStepResult)",
+        "names": "Stop() out0",
+        "types": "Stop() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/bridge.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "bridge",
+          "name": "Stop",
+          "receiver_type": "*bridgeTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "gateway/listener": {
+    "info": {
+      "go_module": "github.com/kuetix/std-gateway",
+      "namespace": "gateway",
+      "class": "listener",
+      "label": "Listener Module",
+      "description": "Handles listener operations for gateway service"
+    },
+    "methods": [
+      {
+        "value": "Announce",
+        "label": "Announce(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Announce(config) out0",
+        "types": "Announce(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Announce",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List() (out0 domain.FlowStepResult)",
+        "names": "List() out0",
+        "types": "List() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "List",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Announce",
+        "label": "Announce(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Announce(config) out0",
+        "types": "Announce(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Announce",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Start",
+        "label": "Start(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Start(config) out0",
+        "types": "Start(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Start",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List() (out0 domain.FlowStepResult)",
+        "names": "List() out0",
+        "types": "List() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "List",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Set",
+        "label": "Set(name string, enabled bool) (out0 domain.FlowStepResult)",
+        "names": "Set(name, enabled) out0",
+        "types": "Set(string, bool) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Set",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "bool"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "name",
+            "enabled"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Stop",
+        "label": "Stop() (out0 domain.FlowStepResult)",
+        "names": "Stop() out0",
+        "types": "Stop() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Stop",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Set",
+        "label": "Set(name string, enabled bool) (out0 domain.FlowStepResult)",
+        "names": "Set(name, enabled) out0",
+        "types": "Set(string, bool) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Set",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "bool"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "name",
+            "enabled"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Start",
+        "label": "Start(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Start(config) out0",
+        "types": "Start(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Start",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Stop",
+        "label": "Stop() (out0 domain.FlowStepResult)",
+        "names": "Stop() out0",
+        "types": "Stop() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-gateway",
+          "file_path": "modules/gateway/transitions/listener.go",
+          "module_path": "modules",
+          "namespace": "gateway",
+          "class": "listener",
+          "name": "Stop",
+          "receiver_type": "*listenerTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  }
+}

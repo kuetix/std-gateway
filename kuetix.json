@@ -1,0 +1,17 @@
+{
+  "name": "kuetix/gateway",
+  "type": "package",
+  "description": "Kuetix package: protocol adapters for a broker - STOMP 1.0/1.1/1.2 and AMQP 1.0 servers, a runtime on/off registry and spoof-proof peer stamping. Adapters hold only framing and session state and call the broker's REST API, so auth, ACLs, routing and redelivery stay in WSL",
+  "version": "0.1.0",
+  "engine": "v1.2.0",
+  "publisher": "",
+  "keywords": [
+    "kuetix",
+    "kuetix/gateway",
+    "gateway",
+    "stomp",
+    "amqp",
+    "protocol",
+    "package"
+  ]
+}
